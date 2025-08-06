@@ -24,7 +24,7 @@ function moveOutputPlugin() {
 
 export default defineConfig({
   // base 的寫法:
-  // base: 更換成要連結 github 的 '/Repository 的名稱/'
+  // base: 更換成要連結 github 的 '/Repository 的名稱/' 
   base: '/viteWebsite_test/',
   plugins: [
     liveReload(['./layout/**/*.ejs', './pages/**/*.ejs', './pages/**/*.html']),
